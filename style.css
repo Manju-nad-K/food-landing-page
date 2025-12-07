@@ -1,3 +1,6 @@
+
+
+
 * {
     margin: 0;
     padding: 0;
@@ -6,13 +9,21 @@
 
 body {
     font-family: "Poppins", sans-serif;
+    background: linear-gradient(90deg, #fafcc4, #fbc1c3, #e7b8ff);
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
+.gallery-section {
+    display: flex;
+    gap: 18px;
+    padding: 70px 50px;
+    align-items: center;
+}
 
-
- header {
+header {
     background: #ff7b6b;
-    padding: 15px;
+    padding: 19px;
     position: relative;
 }
 
@@ -22,8 +33,8 @@ nav ul {
     gap: 70px;
     list-style: none;
     justify-content: start;
-     padding-left: 150px;
-     letter-spacing: 5px;
+    padding-left: 150px;
+    letter-spacing: 5px;
 }
 
 nav li {
@@ -32,14 +43,22 @@ nav li {
     font-weight: 700;
     letter-spacing: 2px;
     cursor: pointer;
-     
+}
+
+nav img.menu-icon {
+    width: 40px;
+    cursor: pointer;
+    position: absolute;
+    right: 150px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 999;
 }
 
 .menu img {
     width: 28px;
     cursor: pointer;
 }
-
 
 .hero {
     display: flex;
@@ -50,7 +69,6 @@ nav li {
 .content {
     flex: 1;
     padding: 60px;
-    background: linear-gradient(90deg, #fafcc4, #fbc1c3);
 }
 
 .content h1 {
@@ -63,8 +81,8 @@ nav li {
 }
 
 .content p {
-        margin-left: 30px;
-        margin-top: 50px;
+    margin-left: 30px;
+    margin-top: 50px;
     line-height: 1.6;
     font-size: 16px;
     margin-bottom: 30px;
@@ -77,12 +95,11 @@ button {
     padding: 14px 40px;
     border: none;
     width: 210px;
-   
     height: 45px;
     border-radius: 0px;
     font-size: 16px;
     cursor: pointer;
-    transition: .3s; 
+    transition: .3s;
     margin-top: 50px;
     margin-left: 30px;
 }
@@ -101,16 +118,6 @@ button:hover {
     object-fit: cover;
 }
 
-
-
-.gallery-section {
-    display: flex;
-    gap: 18px;
-    padding: 70px 50px;
-    background: linear-gradient(90deg, #fdf5c4, #fbbdc4, #e7b8ff);
-    align-items: center;
-}
-
 .gallery-images {
     width: 45%;
     display: grid;
@@ -124,7 +131,6 @@ button:hover {
     width: 100%;
     height: 200px;
     object-fit: cover;
-  
 }
 
 #img2 {
@@ -133,7 +139,7 @@ button:hover {
 
 #img2 img {
     height: 420px;
-    width:90% ;
+    width: 90%;
 }
 
 .gallery-content {
@@ -146,17 +152,16 @@ button:hover {
     justify-content: center;
     margin-top: 100px;
 }
-.small-text{
-  
- 
-   margin-bottom: 20px;
-   font-size: 14px;
-}
-#click{
-   font-size: 14px;
-   font-weight: 100; 
+
+.small-text {
+    margin-bottom: 20px;
+    font-size: 14px;
 }
 
+#click {
+    font-size: 14px;
+    font-weight: 100;
+}
 
 .gallery-content h2 {
     font-size: 43px;
@@ -175,328 +180,189 @@ button:hover {
     gap: 10px;
 }
 
-
-
-
-
 #closeMenu {
     display: none;
-}
-
-
-nav img.menu-icon {
-    width: 28px;
-    cursor: pointer;
-    position: absolute;
-    right: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 999;
-}
-
-
-
-
-
-
-#closeMenu {
     position: absolute;
     right: 20px;
     top: 18px;
     font-size: 28px;
     cursor: pointer;
-}
-
-
-
- 
-#closeMenu {
     width: 28px;
-    cursor: pointer;
-    display: none; 
 }
-
 
 
 
 
 @media (min-width: 769px) {
-   
-    #closeMenu {
-        display: none !important;
-    }
-
-    #navMenu {
-        display: flex !important; 
-    }
+    #closeMenu { display: none !important; }
+    #navMenu { display: flex !important; }
 }
 
 @media(max-width: 768px) {
-
-
-    
-    nav ul {
-        display: none;
-    }
-
-   
-
-    #closeMenu {
-        display: none;
-        position: absolute;
-        right: 8px;
-        top: 5%;
-        transform: translateY(-50%);
-        font-size: 26px;
-    }
+    nav img.menu-icon { right: 20px; }
+    nav ul { display: none; }
 }
-
-
-
-
-
 
 @media (min-width:1440px) {
 
-  
-    nav li {
-        font-size: 28px;
-        letter-spacing: 3px;
-    }
+    nav li { font-size: 28px; letter-spacing: 3px; }
+    nav ul { gap: 40px; }
 
-    nav ul {
-        gap: 40px;
-    }
+    .content { padding: 120px; }
+    .content h1 { font-size: 60px; letter-spacing: 5px; }
+    .content p { font-size: 19px; width: 70%; line-height: 1.3; }
 
-   
-    .content {
-        padding: 120px;
-    }
+    button { font-size: 18px; padding: 18px 55px; width: 250px; }
 
-    .content h1 {
-        font-size: 60px;
-        letter-spacing: 5px;
+    .gallery-section { padding: 140px 120px; gap: 50px; }
+    .gallery-images { width: 50%; gap: 18px; }
+    .gallery-images img { height: 290px; }
+    #img2 img { height: 600px; }
 
-    }
-
-    .content p {
-        font-size: 19px;
-        width: 70%;
-        line-height: 1.3;
-    }
-
-    button {
-        font-size: 18px;
-        padding: 18px 55px;
-        width: 250px;
-
-       
-    }
-
-    .image-box img {
-        height: 100%;
-    }
-
-
-    .gallery-section {
-        padding: 140px 120px;
-        gap: 50px;
-    }
-
-    .gallery-images {
-        width: 50%;
-        gap: 18px;
-    }
-
-    .gallery-images img {
-        height: 285px;
-    }
-
-    #img2 img {
-        height: 600px;
-    }
-
-    .gallery-content {
-        width: 45%;
-        padding: 100px;
-        border-radius: 20px;
-    }
-
-    .gallery-content h2 {
-        font-size: 30px;
-        line-height: 1.1;
-        letter-spacing: 4px;
-    }
-
-    .gallery-content a {
-        font-size: 30px;
-    }
+    .gallery-content { width: 45%; padding: 100px; border-radius: 20px; }
+    .gallery-content h2 { font-size: 30px; line-height: 1.1; letter-spacing: 4px; }
+    .gallery-content a { font-size: 30px; }
 }
-
-
-
 
 @media (max-width:1024px) {
     nav li { font-size: 15px; }
-     nav ul {
-        justify-content: center;
-        padding-left: 0;
-        gap: 25px;
-    }
+    nav ul { justify-content: center; padding-left: 0; gap: 25px; }
+
     .content h1 { font-size: 40px; }
     .content p { font-size: 14px; }
-    button { font-size: 15px;width: 250px; }
+
+    button { font-size: 15px; width: 250px; }
     .gallery-content h2 { font-size: 38px; }
-
-    .image-box {
-    flex: 1;
 }
-
-.image-box img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-}
-
 
 @media (max-width:900px) {
     .hero { flex-direction: column; text-align: center; }
     .image-box { height: 350px; }
-  
-     nav ul {
-        
+
+    nav ul {
         flex-direction: column;
         align-items: center;
         gap: 15px;
         padding: 20px 0;
     }
+
     .gallery-section { flex-direction: column; }
     .gallery-images, .gallery-content { width: 100%; }
     .gallery-content { text-align: center; }
 }
-
 
 @media (max-width:768px) {
     nav li { font-size: 14px; padding: 0 10px; }
     .content h1 { font-size: 32px; }
     .content p { font-size: 13px; }
     .gallery-content h2 { font-size: 30px; }
-     .menu {
-        display: none;
-    }
+    .menu { display: none; }
 }
-
 
 @media (max-width:600px) {
     nav li { font-size: 13px; }
     .content { padding: 30px; }
     .image-box { height: 300px; }
     button { padding: 10px 25px; }
-     .gallery-section{
-        margin-top: -10px;
-     }
+
+    .gallery-section { margin-top: -10px; }
+
     .gallery-images {
         display: flex;
         flex-direction: column;
         gap: 15px;
-        /* width: 100%; */
     }
 
-    .gallery-images img {
+    .gallery-images img,
+    #img2 img {
         width: 300px;
         height: 250px;
         object-fit: cover;
         margin-left: -5px;
-
-    }
-
-    #img2 img {
-        height: 250px; 
-         width: 300px;
-           margin-left: -5px;
-    }
-
-    #img2 {
-        grid-row: auto; 
     }
 }
 
-
 @media (max-width:425px) {
+
     nav ul { flex-direction: column; gap: 8px; }
+
     .content h1 { font-size: 28px; margin-left: 10px; }
-     .content p{margin-left: 10px;}
+    .content p { margin-left: 10px; }
+
     .image-box { height: 260px; }
-     button { font-size: 9px; padding: 4px 7px;margin-left: 10px;height: 30px;width: 170px; }
-     .gallery-section{
-        margin-top: -10px;
-     }
-    .gallery-images { grid-template-columns: 1fr; }
-    #img2 { grid-row: auto; }
-      .gallery-images {
+
+    button { font-size: 9px; padding: 4px 7px; margin-left: 10px; height: 30px; width: 170px; }
+
+    .gallery-section { margin-top: -10px; }
+    .gallery-content h2 { font-size: 19px; }
+    .small-text { padding-right: 87px; }
+
+    .gallery-content a { margin-left: 20px; }
+
+    .gallery-images {
         display: flex;
         flex-direction: column;
         gap: 15px;
-        /* width: 100%; */
     }
 
-    .gallery-images img {
+    .gallery-images img,
+    #img2 img {
         width: 200px;
         height: 150px;
-        object-fit: cover;
-        margin-left: -4px;
-
+        margin-left: 12px;
     }
 
-    #img2 img {
-        height: 150px; 
-         width: 200px;
-           margin-left: -4px;
-    }
-
-    #img2 {
-        grid-row: auto; 
-    }
+    nav img.menu-icon { right: 15px; }
 }
-
 
 @media (max-width:375px) {
+
     .content h1 { font-size: 10px; }
     .content p { font-size: 10px; width: 100%; }
-    button { font-size: 11px; padding: 8px 20px;height: 30px;width: 170px; }
-  
+
+    button { font-size: 11px; padding: 8px 20px; height: 30px; width: 170px; }
+
     .gallery-content {
-        padding: 15px;
+        width: 260px;
+        padding: 16px;
+        margin-left: 13px;
     }
 
-    .gallery-content h2 {
-        font-size: 20px;
-        line-height: 1.2;
-    }
+    .gallery-content h2 { font-size: 20px; line-height: 1.2; }
+    .gallery-content a { font-size: 13px; }
 
-    .gallery-content a {
-        font-size: 13px;
+    .gallery-images img,
+    #img2 img {
+        width: 200px;
+        height: 150px;
+        margin-left: -5px;
     }
 }
 
-
 @media (max-width:320px) {
+
     nav li { font-size: 11px; }
     .content { padding: 20px; }
     .content h1 { font-size: 20px; }
+
     button { font-size: 12px; padding: 7px 16px; }
-    .gallery-content {
-        padding: 15px;
-    }
 
-    .gallery-content h2 {
-        font-size: 20px;
-        line-height: 1.2;
-    }
+    .gallery-content { padding: 15px; }
+    .gallery-content h2 { font-size: 20px; }
+    .gallery-content a { font-size: 13px; }
 
-    .gallery-content a {
-        font-size: 13px;
-    }
+    nav img.menu-icon { right: 10px; }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
